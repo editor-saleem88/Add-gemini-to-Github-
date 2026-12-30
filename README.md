@@ -1,2 +1,3 @@
 # Add-gemini-to-Github-
-hoe to connect gemini to github
+how to connect gemini to github
+hyperframe tool connect
